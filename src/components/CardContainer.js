@@ -32,7 +32,11 @@ export function ProjectCard({ project }) {
   return (
     <div className="bg-[#0f1a2b] w-full rounded-xl shadow-lg border border-gray-700 p-3 hover:scale-[1.01] transition-transform duration-200">
       <div className="w-full h-40 bg-[#132238] rounded-lg overflow-hidden flex items-center justify-center mb-3">
-        <img src={project.image} className="w-full h-full object-cover" />
+        <img
+          src={project.image}
+          alt={project.title}
+          className="w-full h-full object-cover"
+        />
       </div>
 
       <div className="p-5">

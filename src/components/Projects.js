@@ -1,5 +1,4 @@
 import { ProjectCard, projectData } from "./CardContainer";
-import DiceProject from "./SenseDose.png"
 
 function Projects() {
   return(

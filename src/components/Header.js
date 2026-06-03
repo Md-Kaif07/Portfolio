@@ -2,7 +2,6 @@ import { FaGithub, FaBars, FaTimes } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
 import { CiInstagram } from "react-icons/ci";
 import { GiMoon } from "react-icons/gi";
-import Projects from "./Projects";
 import { useState } from "react";
 
 function Header() {
