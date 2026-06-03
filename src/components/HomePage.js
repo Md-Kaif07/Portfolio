@@ -37,7 +37,7 @@ function HomePage() {
       <div className="p-[3px] rounded-2xl bg-gradient-to-r from-blue-500 to-cyan-400">
         <img
           src={MyPic}
-          alt="Profile Picture"
+          alt="Profile"
           className="w-[260px] sm:w-[300px] md:w-[380px] h-[340px] sm:h-[410px] md:h-[450px] rounded-2xl shadow-xl object-cover opacity-90 "
           style={{ filter: "brightness(0.85) contrast(1.05)" }}
         />
